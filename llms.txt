@@ -1,0 +1,19 @@
+# field-service-price-watch
+
+> A typed Python workflow for scheduled competitor catalog checks in field service.
+
+## What this repository proves
+
+User outcome: A runnable typed decision flow for dispatch-aware competitor checks.
+Use case: field service monitoring
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `os.environ["INFRAI_API_KEY"]`
+
+Infrai capabilities used: web.search, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_service_watch.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
